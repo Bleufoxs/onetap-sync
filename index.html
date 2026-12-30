@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OneTap Sync — Support</title>
+  <meta name="description" content="Official support page for OneTap Sync, an offline MIDI scene automation app for iPad and iPhone." />
+  <style>
+    :root {
+      --bg: #f4f6fa;
+      --card: #ffffff;
+      --border: #dde3ec;
+      --text: #111827;
+      --muted: #4b5563;
+      --accent: #0077cc;
+      --accent-green: #00a859;
+      --pill-bg: #eef4ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0e14;
+        --card: #141923;
+        --border: #263042;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #22d3ee;
+        --accent-green: #10b981;
+        --pill-bg: #182334;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Hiragino Sans", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    header img {
+      width: 88px;
+      height: 88px;
+      border-radius: 20px;
+      flex-shrink: 0;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+    }
+    .tagline {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.85rem;
+      border: 1px solid var(--border);
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.2rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+    h3 {
+      margin: 16px 0 6px;
+      font-size: 1rem;
+      color: var(--accent);
+    }
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 6px; }
+    .faq-item { margin-bottom: 14px; }
+    .faq-item:last-child { margin-bottom: 0; }
+    .faq-q {
+      font-weight: 700;
+      margin: 0 0 4px;
+    }
+    .faq-a {
+      margin: 0;
+      color: var(--muted);
+    }
+    .contact-box {
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--pill-bg);
+      border: 1px solid var(--border);
+      margin-top: 10px;
+    }
+    a { color: var(--accent); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
+    @media (max-width: 560px) {
+      header { flex-direction: column; text-align: center; }
+      .nav-links { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="app-icon.png" alt="OneTap Sync App Icon" />
+      <div>
+        <h1>OneTap Sync</h1>
+        <p class="tagline">Offline MIDI Scene Automation for iPad &amp; iPhone</p>
+        <div class="nav-links">
+          <a class="pill" href="#features">Features</a>
+          <a class="pill" href="#faq">FAQ</a>
+          <a class="pill" href="#contact">Contact Support</a>
+          <a class="pill" href="#ja">日本語サポート</a>
+          <a class="pill" href="privacy.html">Privacy Policy</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="features">
+      <h2>Key Features</h2>
+      <ul>
+        <li><strong>One-Tap Tempo Sync:</strong> Tap START (or press Spacebar / external MIDI footswitch) on the count-in to automate MIDI CC scene changes with configurable pre-roll lead-in.</li>
+        <li><strong>100% Offline &amp; Zero Latency:</strong> Built natively with CoreMIDI—no internet connection, account login, or cloud service required on stage.</li>
+        <li><strong>Multi-Gear MIDI CC Mapping:</strong> Customize the Scene CC number (0–127), individual Scene A–H values (0–127), and START/STOP MIDI IN trigger to match your processor.</li>
+        <li><strong>Interactive Timeline &amp; Realtime REC:</strong> Edit scene markers directly on the timeline, locate mid-song for rehearsal, or record your actual footswitch changes in realtime.</li>
+        <li><strong>Song Library, Setlists &amp; Backup:</strong> Organize master songs into reusable setlists, import/export Standard MIDI Files (<code>.mid</code>), and back up or restore all data via JSON.</li>
+        <li><strong>Stage Ready:</strong> Background MIDI operation behind full-screen sheet music apps, silent status banners, Stage Lock mode, built-in speaker safety guard, and Dark/Light themes.</li>
+      </ul>
+    </section>
+
+    <section id="faq">
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <p class="faq-q">Q. How do I connect my guitar multi-effects processor?</p>
+        <p class="faq-a">Connect your iPad or iPhone directly to your MIDI-compatible processor via a USB-C / Lightning cable (or class-compliant USB MIDI interface). Open <strong>MIDI Settings</strong> from the top bar and tap <strong>Rescan</strong> if needed.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">Q. Can I use it with different multi-effects units?</p>
+        <p class="faq-a">Yes. Open <strong>MIDI Settings &gt; MIDI CC Mapping</strong> to choose a preset (such as CC #43, CC #69, or CC #34) or customize the CC number, each Scene A–H value (0–127), and the START/STOP MIDI IN trigger.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">Q. Why didn't the START/STOP chime play when connected via USB?</p>
+        <p class="faq-a">Many USB-C guitar processors act as USB audio interfaces and automatically capture iPadOS audio output. To prevent accidental sound output to your amp or PA, the built-in speaker safety guard blocks chimes while routed to USB audio. Use the audio route picker inside <strong>MIDI Settings</strong> (or iPad Control Center) to switch audio output back to <strong>iPad</strong>.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">Q. How do I move my songs and setlists to another device?</p>
+        <p class="faq-a">Open the <strong>Setlist / Library Manager</strong>, scroll to <strong>Full Data Backup (JSON)</strong>, tap <strong>Export Backup (.json)</strong> to save to iCloud Drive or Files, and tap <strong>Restore (.json)</strong> on your other device.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Support</h2>
+      <p>If you encounter any issues, have questions about MIDI setup, or would like to request a feature, please contact us:</p>
+      <div class="contact-box">
+        <p style="margin: 0 0 6px;"><strong>Developer:</strong> isao</p>
+        <p style="margin: 0;"><strong>Email:</strong> <a href="mailto:ikuox800@gmail.com">ikuox800@gmail.com</a></p>
+      </div>
+    </section>
+
+    <section id="ja">
+      <h2>日本語サポート（Japanese Support）</h2>
+      <p><strong>OneTap Sync</strong> は、iPad / iPhone とギター用マルチエフェクターを USB ケーブルで直結し、完全オフラインで曲中のシーン切替（MIDI CC）を自動化するアプリです。</p>
+      <h3>よくある質問</h3>
+      <ul>
+        <li><strong>他メーカーのマルチエフェクターでも使えますか？</strong><br />はい。画面上段の MIDI ボタン →「MIDI CC Mapping」から、CC 番号（0〜127）・A〜H 個別の値・START/STOP 受信用 CC を自由に変更できます。</li>
+        <li><strong>USB 接続時に START / STOP 動作音が鳴らない場合は？</strong><br />USB オーディオ対応機材を繋ぐと iPadOS の音声出力が自動で USB 側へ切り替わるため、PA・アンプへの誤出力防止ガードが働きます。設定内のオーディオ出力切替ボタン（またはコントロールセンター）から出力先を「iPad」に戻してください。</li>
+        <li><strong>別端末（iPad ⇄ iPhone）へデータを移行したい場合は？</strong><br />管理画面下部の「Full Data Backup (JSON)」から一括書き出しし、別端末で「Restore (.json)」を実行してください。</li>
+      </ul>
+      <p>お問い合わせは上記のサポートメールアドレスまでご連絡ください。<a href="privacy.html">プライバシーポリシーはこちら</a>。</p>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 isao • <a href="privacy.html">Privacy Policy</a></p>
+    </footer>
+  </div>
+</body>
+</html>
